@@ -1,18 +1,17 @@
-# 大文件（超过 50MB 的，用 GitHub Releases 或 Git LFS 单独管理）
+# 忽略所有非汉化补丁的文件
 *.exe
-香草纪元2.7.0_服务端客户端所需文件.zip
-mcef-libraries.zip
-香草纪元2.7.0_客户端发布包.zip
+*.pdf
+Complementary*.zip
+FreshAnimations*.zip
+香草纪元2.7.0_服务端客户端所需文件*
+mcef-libraries*
+超级傻瓜教程*
 
-# 源文件夹（里面都是重复的，不需要上传）
+# 忽略源代码文件夹
 vefc2.7.0/
 香草纪元2.7.0_客户端发布包/
 香草纪元2.7.0_服务端客户端所需文件/
 开服用/
 服务器文件（备份）/
 香草纪元汉化补丁/
-
-# 临时文件
-*.tmp
-.DS_Store
-Thumbs.db
+一键修复补丁/
